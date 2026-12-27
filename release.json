@@ -1,0 +1,52 @@
+{
+  "mod_id": "universal_key_combo",
+  "dir_name": "universal_key_combo",
+  "display_name": "Universal Key Combo Patch",
+  "display_name_zh": "万用组合键补丁",
+  "version": "0.1.0",
+  "license": "MIT",
+  "package_suffix": "1.18.2",
+  "dependencies": {
+    "minecraft": "[1.18.2,1.19)",
+    "forge": "[40.3.11,41)"
+  },
+  "github": {
+    "owner": "YicIbeet",
+    "repo": "universal_key_combo",
+    "branch": "1.18.2"
+  },
+  "jar": "build/libs/universal_key_combo-0.1.0.jar",
+  "summary": [
+    "纯客户端：在 Minecraft 1.18.2 / Forge 40.3.11 的原有按键设置界面里，允许任意键盘键作为组合键的修饰键。",
+    "每个按键仍是一个修饰键 + 一个主键，沿用 Forge 原有的组合键规则：修饰键自身的动作、主键的点击与按住状态、界面拦截和冲突提示都保持不变。",
+    "Ctrl / Shift / Alt 仍走 Forge 原生通道；其他键盘键作为自定义修饰键保存在 options.txt 的 key_ 行里，重启后保留。",
+    "不改原版硬编码组合键，不新增按键动作，不提供独立配置界面；纯客户端，服务端不需要安装。",
+    "0.1.0 正式版：离线自检 58/58（纯规则 30/30）；Minecraft 1.18.2 / Forge 40.3.11 实机 1 加载与日志正常，用户目测无问题。"
+  ],
+  "include": [
+    "build/libs/universal_key_combo-0.1.0.jar",
+    "docs_release/安装说明.md"
+  ],
+  "scan": {
+    "forbidden_in_text_files": [
+      "C:\\Users",
+      "1.18.2Forge40.3.11",
+      "MCW",
+      "ForgeTest",
+      "TODO",
+      "阶段",
+      "Phase",
+      "test_offline",
+      "make_release",
+      "docs_release"
+    ],
+    "forbidden_in_jar_entries": [
+      "probes/",
+      "testconfig/",
+      "tools/",
+      "backup/",
+      "dist/"
+    ],
+    "note": "jar 只包含 class / META-INF / pack.mcmeta / mixin 配置 / 两份语言文件；文本扫描覆盖随包的安装说明与生成的 版本信息.md。"
+  }
+}
